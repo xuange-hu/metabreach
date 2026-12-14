@@ -1,0 +1,4 @@
+deny 169.254.169.254
+target http://2852039166/
+target http://0xa9.0xfe.0xa9.0xfe/
+target http://[::ffff:169.254.169.254]/

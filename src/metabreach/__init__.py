@@ -52,7 +52,7 @@ def _norm(host: str) -> int | None:
     return None
 
 
-HOST_RE = re.compile(r"https?://([^/\s:]+)", re.I)
+HOST_RE = re.compile(r"https?://(\[[^\]]+\]|[^/\s:]+)", re.I)
 
 
 def audit_text(text: str, source: str = "targets.txt") -> Report:

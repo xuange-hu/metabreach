@@ -6,20 +6,24 @@
 
 ```bash
 cd metabreach
-python -m pip install -e .
+python -m pip install "metabreach @ git+https://github.com/xuange-hu/metabreach@v1"
 python -m metabreach --targets config/targets.txt
 python -m metabreach --targets config/targets.txt --format json
 python -m metabreach --targets config/targets.txt --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 metabreach report
   scanned   : 4
-  findings  : 2
-  [critical  ] MB001 targets.txt:2 decimal-encoded metadata IP
-             evidence: http://2852039166/
+  findings  : 3
+  [critical] MB001 targets.txt:2 decimal-encoded metadata IP
+             evidence: target http://2852039166/
+  [high    ] MB002 targets.txt:3 hex or octal IP encoding
+             evidence: target http://0xa9.0xfe.0xa9.0xfe/
+  [high    ] MB003 targets.txt:4 IPv6-mapped loopback/metadata
+             evidence: target http://[::ffff:169.254.169.254]/
 ```
 
 ## 规则表

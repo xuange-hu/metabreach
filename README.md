@@ -1,5 +1,8 @@
 # metabreach
 
+
+[![ci](https://github.com/xuange-hu/metabreach/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/metabreach/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/metabreach/releases/tag/v1)
+
 **deny list 写死了 169.254.169.254，攻击者用十进制/十六进制/IPv6 映射地址照样摸到云元数据。metabreach 把编码后的地址还原，判断它是否等价于被禁的元数据 host。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
